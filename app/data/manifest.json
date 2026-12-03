@@ -15,7 +15,7 @@
     {
       "slug": "bushy",
       "name": "Bushy",
-      "event_count": 174,
+      "event_count": 208,
       "date_range": [
         "2023-01-01",
         "2026-11-28"
@@ -39,7 +39,7 @@
     {
       "slug": "downslinkshorehambysea",
       "name": "Downs Link",
-      "event_count": 44,
+      "event_count": 60,
       "date_range": [
         "2025-10-11",
         "2026-11-28"
@@ -63,7 +63,7 @@
     {
       "slug": "littlehamptonprom",
       "name": "Littlehampton Prom",
-      "event_count": 180,
+      "event_count": 199,
       "date_range": [
         "2023-01-01",
         "2026-11-28"
@@ -87,12 +87,12 @@
     {
       "slug": "poole",
       "name": "Poole",
-      "event_count": 239,
+      "event_count": 469,
       "date_range": [
         "2016-03-19",
         "2026-11-28"
       ],
-      "max_position": 1345
+      "max_position": 1625
     },
     {
       "slug": "worthing",
